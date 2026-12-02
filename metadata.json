@@ -1,0 +1,6 @@
+{
+  "name": "Fitness 30 Max",
+  "description": "Shaxsiy 30 kunlik fitness dasturi, biomekanik mashq animatsiyalari, virtual murabbiy va natijalar kuzatuvi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

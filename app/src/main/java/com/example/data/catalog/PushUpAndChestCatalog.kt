@@ -1,0 +1,871 @@
+package com.example.data.catalog
+
+import com.example.domain.model.Difficulty
+import com.example.domain.model.Exercise
+import com.example.domain.model.ExerciseUnit
+import com.example.domain.model.MuscleGroup
+
+val pushUpAndChestExercises: List<Exercise> = listOf(
+    Exercise(
+        id = "pushup_standard",
+        nameUz = "Oddiy otjimaniya",
+        nameEn = "Standard Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 15,
+        defaultRestSeconds = 75,
+        startPosition = "Kaftlar yelka kengligidan biroz kengroq, barmoqlar oldinga qaragan, boshdan tovongacha gavda bitta to‘g‘ri chiziqda.",
+        steps = listOf(
+            "Qorin va dumba mushaklarini taranglashtiring, belni osiltirmang.",
+            "Tirsaklarni tanadan 45° burchak ostida orqaga bukib, ko‘krakni polga 3–4 sm qolguncha tushiring.",
+            "Pastki nuqtada qisqa nazorat qiling va kaftlar bilan polni itarib boshlang‘ich holatga qayting."
+        ),
+        breathing = "Pastga tushishda burun orqali nafas oling, yuqoriga itarishda og‘iz orqali nafas chiqaring.",
+        commonMistakes = listOf(
+            "Tirsaklarni 90° ga yoyib yuborish (yelka bo‘g‘imiga ortiqcha bosim).",
+            "Belni ichkariga bukish yoki tosni haddan tashqari ko‘tarish.",
+            "Yarim amplitudada tez bajarish."
+        ),
+        correctVsWrong = "To‘g‘ri: Tirsaklar 45°, gavda tekis, ko‘krak polga yaqin tushadi." to
+            "Noto‘g‘ri: Bo‘yin oldinga chiqadi, bel cho‘kadi va tirsaklar yelka chizig‘ida yoyiladi.",
+        safetyNotes = "Bilaklarda noqulaylik bo‘lsa, mushtda yoki qizishdan keyin bajaring.",
+        easierId = "pushup_incline",
+        harderId = "pushup_paused"
+    ),
+    Exercise(
+        id = "pushup_wide",
+        nameUz = "Keng qo‘lli otjimaniya",
+        nameEn = "Wide-Grip Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.TRICEPS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 12,
+        defaultRestSeconds = 75,
+        startPosition = "Kaftlar yelka kengligidan 1.5 baravar kengroq, barmoqlar biroz tashqariga (15°) burilgan.",
+        steps = listOf(
+            "Kuraklarni yengil pastga tushirib, gavdani tekislang.",
+            "Ko‘krakning tashqi qismini cho‘zgan holda sekin pastga tushing.",
+            "Kaftlarni bir-biriga yaqinlashtirgandek his bilan yuqoriga itaring."
+        ),
+        breathing = "Tushishda nafas oling, ko‘tarilishda nafas chiqaring.",
+        commonMistakes = listOf(
+            "Kaftlarni haddan tashqari keng qo‘yish natijasida yelka oldiga og‘riq tushishi.",
+            "Boshni pastga osiltirish."
+        ),
+        correctVsWrong = "To‘g‘ri: Bilaklar pastki nuqtada polga tik turadi." to
+            "Noto‘g‘ri: Kaftlar juda uzoqda va yelka bo‘g‘imi oldinga buraladi.",
+        safetyNotes = "Yelkada qisilish sezilsa, qo‘l oralig‘ini biroz toraytiring.",
+        easierId = "pushup_standard",
+        harderId = "pushup_archer"
+    ),
+    Exercise(
+        id = "pushup_close",
+        nameUz = "Tor qo‘lli otjimaniya",
+        nameEn = "Close-Grip Push-Up",
+        category = MuscleGroup.TRICEPS,
+        primaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 75,
+        startPosition = "Kaftlar yelka kengligida yoki undan biroz torroq, ko‘krak ostida joylashgan.",
+        steps = listOf(
+            "Tirsaklarni qovurg‘alarga yaqin tuting.",
+            "Ko‘krak qafasini kaftlar orasiga tushiring.",
+            "Triceps kuchi bilan tirsaklarni to‘liq yozib ko‘tariling."
+        ),
+        breathing = "Pastga tushishda nafas oling, yuqoriga chiqishda nafas chiqaring.",
+        commonMistakes = listOf(
+            "Tirsaklarning yon tomonga ochilib ketishi.",
+            "Bilakni haddan tashqari bukish."
+        ),
+        correctVsWrong = "To‘g‘ri: Tirsaklar tanaga parallel orqaga bukiladi." to
+            "Noto‘g‘ri: Tirsaklar ikki yonga ketadi va triceps yuki kamayadi.",
+        safetyNotes = "Tirsak bo‘g‘imida noqulaylik bo‘lsa, amplitudani nazorat qiling.",
+        easierId = "pushup_standard",
+        harderId = "pushup_diamond"
+    ),
+    Exercise(
+        id = "pushup_diamond",
+        nameUz = "Olmos otjimaniya",
+        nameEn = "Diamond Push-Up",
+        category = MuscleGroup.TRICEPS,
+        primaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 8,
+        defaultRestSeconds = 90,
+        startPosition = "Bosh va ko‘rsatkich barmoqlar ko‘krak markazi ostida uchburchak (olmos) shaklini hosil qiladi.",
+        steps = listOf(
+            "Press va dumbani qattiq tutib, yelkalarni oldinga siljiting.",
+            "Tirsaklarni 30–45° orqaga bukib, ko‘krakni barmoqlar ustiga tushiring.",
+            "Triceps va ichki ko‘krak kuchi bilan sekin ko‘tariling."
+        ),
+        breathing = "Tushishda nafas oling, itarishda kuchli nafas chiqaring.",
+        commonMistakes = listOf(
+            "Kaftlarni bosh ostiga (juda yuqoriga) qo‘yish.",
+            "Bilaklarga zo‘riqish tushganda barmoqlarni noto‘g‘ri burish."
+        ),
+        correctVsWrong = "To‘g‘ri: Olmos shakli ko‘krak ostida, tirsaklar orqaga ketadi." to
+            "Noto‘g‘ri: Olmos yuz ostida va tirsaklar quloqqa qarab ochiladi.",
+        safetyNotes = "Bilak og‘risa, kaftlar orasini 4–5 sm ochib bajaring.",
+        easierId = "pushup_close",
+        harderId = "pushup_pseudo_planche"
+    ),
+    Exercise(
+        id = "pushup_archer",
+        nameUz = "Kamonchi otjimaniya",
+        nameEn = "Archer Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS_PER_SIDE,
+        defaultSets = 3,
+        defaultReps = 6,
+        defaultRestSeconds = 90,
+        startPosition = "Kaftlar keng qo‘yilgan, barmoqlar 45° tashqariga qaragan.",
+        steps = listOf(
+            "Bir qo‘l tirsagini bukib gavdani o‘sha qo‘l tomonga tushiring.",
+            "Ikkinchi qo‘l tirsagini deyarli to‘g‘ri saqlab yonga cho‘zing.",
+            "Ishlayotgan qo‘l bilan yuqoriga itarilib, navbatni almashtiring."
+        ),
+        breathing = "Tushishda nafas oling, asosiy itarishda nafas chiqaring.",
+        commonMistakes = listOf(
+            "Tosni burib yuborish.",
+            "Yordamchi qo‘l tirsagini haddan tashqari bukish."
+        ),
+        correctVsWrong = "To‘g‘ri: Yelkalarni yerga parallel tutib yon tomonga silliq tushish." to
+            "Noto‘g‘ri: Gavda egilib, bel buriladi.",
+        safetyNotes = "Bir qo‘lda otjimaniyadan oldingi asosiy tayyorgarlik mashqi. Og‘riqsiz bajaring.",
+        easierId = "pushup_staggered",
+        harderId = "pushup_one_arm_elevated"
+    ),
+    Exercise(
+        id = "pushup_one_arm",
+        nameUz = "Bir qo‘lda otjimaniya",
+        nameEn = "One-Arm Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.ABS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.FOREARMS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS_PER_SIDE,
+        defaultSets = 3,
+        defaultReps = 4,
+        defaultRestSeconds = 120,
+        startPosition = "Oyoqlar yelkadan kengroq ochilgan, tayanch qo‘l ko‘krak markazi ostida, bo‘sh qo‘l bel orqasida.",
+        steps = listOf(
+            "Press va qiyshiq qorin mushaklarini maksimal qattiq tuting.",
+            "Tirsakni tanaga yaqin ushlab, ko‘krakni polga yaqin tushiring.",
+            "Tosni burmagan holda kuchli itarilib boshlang‘ich holatga qayting."
+        ),
+        breathing = "Tushishda chuqur nafas olib qorinni mahkamlang, ko‘tarilishda nafas chiqaring.",
+        commonMistakes = listOf(
+            "Oyoqlarni tor qo‘yib muvozanatni yo‘qotish.",
+            "Tos va yelkani yon tomonga kuchli burish."
+        ),
+        correctVsWrong = "To‘g‘ri: Yelkalar polga parallel, oyoqlar keng tayanchda." to
+            "Noto‘g‘ri: Gavda yonboshlab qoladi va yarim harakat qilinadi.",
+        safetyNotes = "Avval Sport Mahorati bo‘limidagi 6 ta bosqichni og‘riqsiz o‘zlashtiring.",
+        easierId = "pushup_one_arm_elevated",
+        harderId = null
+    ),
+    Exercise(
+        id = "pushup_one_arm_elevated",
+        nameUz = "Tayanchda bir qo‘lli otjimaniya",
+        nameEn = "Elevated One-Arm Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.ABS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS_PER_SIDE,
+        defaultSets = 3,
+        defaultReps = 6,
+        defaultRestSeconds = 90,
+        startPosition = "Mustahkam stol yoki skameyka chetida bir qo‘l kafti mahkam joylashgan, oyoqlar keng.",
+        steps = listOf(
+            "Bo‘sh qo‘lni orqaga tuting, gavdani tekis ushlang.",
+            "Tirsakni 35–45° bukib ko‘krakni tayanchga yaqinlashtiring.",
+            "Nazorat bilan yuqoriga itaring."
+        ),
+        breathing = "Tushishda nafas oling, itarishda nafas chiqaring.",
+        commonMistakes = listOf(
+            "Sirpanadigan mebeldan foydalanish.",
+            "Yelkani quloqqa ko‘tarish."
+        ),
+        correctVsWrong = "To‘g‘ri: Barqaror tayanch va tekis gavda." to
+            "Noto‘g‘ri: Sirpanadigan tayanch va burilgan bel.",
+        safetyNotes = "Tayanch sirpanmasligini albatta tekshiring. Balandlikni haftalar davomida pasaytiring.",
+        easierId = "pushup_archer",
+        harderId = "pushup_one_arm"
+    ),
+    Exercise(
+        id = "pushup_knee",
+        nameUz = "Tizzada otjimaniya",
+        nameEn = "Knee Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 15,
+        defaultRestSeconds = 60,
+        startPosition = "Tizzalar yumshoq gilamchada, boshdan tizzagacha gavda tekis chiziqda.",
+        steps = listOf(
+            "Tosni orqada qoldirmang, oldinga to‘liq tekislang.",
+            "Tirsaklarni 45° bukib ko‘krakni polga tushiring.",
+            "To‘liq yuqoriga ko‘tariling."
+        ),
+        breathing = "Tushishda nafas oling, itarishda nafas chiqaring.",
+        commonMistakes = listOf(
+            "Tosni bukib qoldirish (faqat qo‘llar ishlashi).",
+            "Boshni yerga egish."
+        ),
+        correctVsWrong = "To‘g‘ri: Son va bel bitta tekis chiziqda harakatlanadi." to
+            "Noto‘g‘ri: Dumba orqaga chiqib qoladi.",
+        safetyNotes = "Tizza ostiga yumshoq gilamcha qo‘ying.",
+        easierId = "pushup_incline",
+        harderId = "pushup_standard"
+    ),
+    Exercise(
+        id = "pushup_wall",
+        nameUz = "Devorga tayangan otjimaniya",
+        nameEn = "Wall Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 15,
+        defaultRestSeconds = 45,
+        startPosition = "Devordan bir qadam orqada turing, kaftlar yelka darajasida devorda.",
+        steps = listOf(
+            "Gavdani tekis saqlab ko‘krakni devorga yaqinlashtiring.",
+            "Tirsaklarni tanaga yaqin buking.",
+            "Kaftlar bilan devorni itarib qayting."
+        ),
+        breathing = "Yaqinlashishda nafas oling, itarishda nafas chiqaring.",
+        commonMistakes = listOf("Tovonlarni yerdan uzib belni bukish."),
+        correctVsWrong = "To‘g‘ri: Tovondan boshgacha tekis chiziq." to
+            "Noto‘g‘ri: Bel oldinga bukiladi.",
+        safetyNotes = "Qizish va tiklanish kunlari uchun juda xavfsiz.",
+        easierId = null,
+        harderId = "pushup_incline"
+    ),
+    Exercise(
+        id = "pushup_incline",
+        nameUz = "Baland tayanchda otjimaniya",
+        nameEn = "Incline Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 15,
+        defaultRestSeconds = 60,
+        startPosition = "Kaftlar mustahkam divan yoki skameykaning chetida, oyoqlar orqada.",
+        steps = listOf(
+            "Gavdani tekis tuting va tirsaklarni 45° burchakda buking.",
+            "Ko‘krakning pastki qismini tayanchga yaqinlashtiring.",
+            "Kaftlar bilan itarib boshlang‘ich holatga qayting."
+        ),
+        breathing = "Tushishda nafas oling, ko‘tarilishda nafas chiqaring.",
+        commonMistakes = listOf("Sirpanadigan stuldan foydalanish."),
+        correctVsWrong = "To‘g‘ri: Mustahkam tayanch, ko‘krak tayanch chetiga tegadi." to
+            "Noto‘g‘ri: Bo‘yin tayanchga cho‘ziladi, tos tushib ketadi.",
+        safetyNotes = "Tayanch devorga tirab qo‘yilgan bo‘lsin.",
+        easierId = "pushup_wall",
+        harderId = "pushup_standard"
+    ),
+    Exercise(
+        id = "pushup_decline",
+        nameUz = "Oyoqlar balandlikda otjimaniya",
+        nameEn = "Decline Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 12,
+        defaultRestSeconds = 75,
+        startPosition = "Oyoq uchlari 30–45 sm balandlikdagi tayanchda, kaftlar polda yelka ostida.",
+        steps = listOf(
+            "Qorin va dumbani mahkam tuting — bel cho‘kmasin.",
+            "Yuqori ko‘krak va yelka hisobiga nazorat bilan tushing.",
+            "Kaftlar bilan polni itarib yuqoriga qayting."
+        ),
+        breathing = "Tushishda nafas oling, yuqoriga itarishda chiqaring.",
+        commonMistakes = listOf("Belni egib yuborish.", "Boshni osiltirish."),
+        correctVsWrong = "To‘g‘ri: Yuqori ko‘krak va yelka ishlaydi, bel tekis." to
+            "Noto‘g‘ri: Bel pastga osilib qoladi.",
+        safetyNotes = "Tayanch balandligini 45 sm dan oshirmang.",
+        easierId = "pushup_standard",
+        harderId = "pushup_pike"
+    ),
+    Exercise(
+        id = "pushup_pike",
+        nameUz = "Pike otjimaniya",
+        nameEn = "Pike Push-Up",
+        category = MuscleGroup.SHOULDERS,
+        primaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 90,
+        startPosition = "Tana teskari 'V' shaklida: tos baland, kaftlar yelka kengligida, oyoqlar to‘g‘ri.",
+        steps = listOf(
+            "Boshni kaftlar chizig‘idan biroz oldinga (uchburchak cho‘qqisiga) tushiring.",
+            "Tirsaklarni orqaga-ichkariga bukib turing.",
+            "Yelka kuchi bilan yuqoriga va orqaga boshlang‘ich 'V' holatga itaring."
+        ),
+        breathing = "Bosh tushishida nafas oling, yuqoriga itarishda chiqaring.",
+        commonMistakes = listOf("Boshni to‘g‘ri kaftlar orasiga tushirib, tirsaklarni yoyish."),
+        correctVsWrong = "To‘g‘ri: Bosh kaftlardan oldinga uchburchak bo‘lib tushadi." to
+            "Noto‘g‘ri: Tirsaklar ikki yonga ochilib ketadi.",
+        safetyNotes = "Qo‘lda turishga olib boruvchi eng yaxshi tayyorlov mashqi.",
+        easierId = "pushup_decline",
+        harderId = "wall_handstand_hold"
+    ),
+    Exercise(
+        id = "pushup_hindu",
+        nameUz = "Hindu otjimaniya",
+        nameEn = "Hindu Push-Up",
+        category = MuscleGroup.SHOULDERS,
+        primaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.CHEST, MuscleGroup.LOWER_BACK),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 75,
+        startPosition = "Teskari 'V' (Pike) holatidan boshlanadi.",
+        steps = listOf(
+            "Tirsaklarni bukib, ko‘krakni pol ustidan yoy bo‘ylab oldinga sirg‘alting.",
+            "Yelkalarni ko‘tarib, ko‘krakni ochgan holda 'Kobra' holatiga chiqing.",
+            "Tosni qayta yuqoriga tortib teskari 'V' holatiga qayting."
+        ),
+        breathing = "Oldinga sho‘ng‘ishda nafas oling, yuqoriga qaytishda nafas chiqaring.",
+        commonMistakes = listOf("Belni keskin bukish (dumbani bo‘sh qo‘yish)."),
+        correctVsWrong = "To‘g‘ri: Harakat silliq to‘lqin kabi, dumba faol." to
+            "Noto‘g‘ri: Bel keskin qayriladi.",
+        safetyNotes = "Belda og‘riq bo‘lsa, amplitudani kamaytiring.",
+        easierId = "pushup_pike",
+        harderId = "pushup_dive_bomber"
+    ),
+    Exercise(
+        id = "pushup_dive_bomber",
+        nameUz = "Dive bomber otjimaniya",
+        nameEn = "Dive Bomber Push-Up",
+        category = MuscleGroup.SHOULDERS,
+        primaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.BACK, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 8,
+        defaultRestSeconds = 90,
+        startPosition = "Teskari 'V' holatida, kaftlar yelka kengligidan biroz keng.",
+        steps = listOf(
+            "Hindu usulida pol ustidan oldinga sho‘ng‘ib yuqoriga chiqing.",
+            "Endi xuddi shu pastki yoy bo‘ylab orqaga qaytib teskari 'V' holatiga qayting.",
+            "Har ikki yo‘nalishda ham tirsaklar tanaga yaqin bo‘lsin."
+        ),
+        breathing = "Oldinga va orqaga harakatda ritmik nafas oling.",
+        commonMistakes = listOf("Orqaga qaytishda tosni ko‘tarib ketish (yoyni buzish)."),
+        correctVsWrong = "To‘g‘ri: Kelgan yo‘ldan pastlab orqaga qaytish." to
+            "Noto‘g‘ri: Faqat tosni ko‘tarib qaytarish.",
+        safetyNotes = "Yelka va triceps uchun katta yuklama — asta-sekin boshlang.",
+        easierId = "pushup_hindu",
+        harderId = "pushup_pseudo_planche"
+    ),
+    Exercise(
+        id = "pushup_pseudo_planche",
+        nameUz = "Pseudo planche otjimaniya",
+        nameEn = "Pseudo Planche Push-Up",
+        category = MuscleGroup.SHOULDERS,
+        primaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.FOREARMS, MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 6,
+        defaultRestSeconds = 90,
+        startPosition = "Kaftlar bel chizig‘iga yaqinroq, barmoqlar 45° tashqariga yoki orqaga qaragan, yelkalar kaftlardan oldinga siljitilgan.",
+        steps = listOf(
+            "Oldinga egilish burchagini saqlagan holda tirsaklarni tanaga yopishtirib tushing.",
+            "Pastki nuqtada qorin va bilaklarni tarang tuting.",
+            "Yelka old qismi bilan itarib, kuraklarni yuqorida kengaytiring."
+        ),
+        breathing = "Tushishda nafas oling, yuqoriga chiqishda nafas chiqaring.",
+        commonMistakes = listOf("Ko‘tarilayotganda yelkalarni orqaga qaytarib yuborish."),
+        correctVsWrong = "To‘g‘ri: Yelkalar butun harakat davomida kaftlardan oldinda qoladi." to
+            "Noto‘g‘ri: Oddiy otjimaniyaga aylanib ketadi.",
+        safetyNotes = "Boshlashdan oldin bilaklarni 2 daqiqa yaxshilab qizdiring.",
+        easierId = "pushup_diamond",
+        harderId = null
+    ),
+    Exercise(
+        id = "pushup_spiderman",
+        nameUz = "Spiderman otjimaniya",
+        nameEn = "Spiderman Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.ABS),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.QUADS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 75,
+        startPosition = "Oddiy otjimaniya holati.",
+        steps = listOf(
+            "Pastga tushish bilan birga bir tizzani yon tomondan o‘sha tomon tirsagiga torting.",
+            "Yuqoriga itarilayotganda oyoqni boshlang‘ich holatga qaytaring.",
+            "Keyingi takrorda ikkinchi oyoq bilan bajaring."
+        ),
+        breathing = "Tushishda nafas oling, itarishda chiqaring.",
+        commonMistakes = listOf("Tosni juda baland ko‘tarib yuborish."),
+        correctVsWrong = "To‘g‘ri: Qiyshiq press faol, tizza yonboshdan tirsakka yetadi." to
+            "Noto‘g‘ri: Bel bukilib, tizza yerda sudraladi.",
+        safetyNotes = "Tos harakatchanligi va qiyshiq qorin mushaklarini birga rivojlantiradi.",
+        easierId = "pushup_standard",
+        harderId = "pushup_t"
+    ),
+    Exercise(
+        id = "pushup_staggered",
+        nameUz = "Staggered otjimaniya",
+        nameEn = "Staggered Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 12,
+        defaultRestSeconds = 75,
+        startPosition = "Bir kaft odatdagi joyda, ikkinchi kaft esa 15–20 sm oldinroq yoki orqaroqda joylashgan.",
+        steps = listOf(
+            "Gavdani tekis saqlab ko‘krakni pastga tushiring.",
+            "Orqada turgan qo‘l va oldingi qo‘l yukini his qilib yuqoriga itaring.",
+            "Set yarmida qo‘llar o‘rnini almashtiring."
+        ),
+        breathing = "Tushishda nafas oling, ko‘tarilishda chiqaring.",
+        commonMistakes = listOf("Gavdani bir tomonga egib yuborish."),
+        correctVsWrong = "To‘g‘ri: Yelkalar polga parallel." to
+            "Noto‘g‘ri: Bir yelka pastga tushib qoladi.",
+        safetyNotes = "Bir qo‘lli otjimaniya uchun ajoyib asimmetrik ko‘prik.",
+        easierId = "pushup_standard",
+        harderId = "pushup_archer"
+    ),
+    Exercise(
+        id = "pushup_t",
+        nameUz = "T-otjimaniya",
+        nameEn = "T-Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.BACK),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 75,
+        startPosition = "Oddiy otjimaniya holati.",
+        steps = listOf(
+            "To‘liq bitta otjimaniya bajaring.",
+            "Yuqori nuqtada gavdani bir yonga burib, bir qo‘lni shiftga to‘g‘ri ko‘taring ('T' harfi).",
+            "Qaytib yana otjimaniya bajaring va boshqa tomonga buriling."
+        ),
+        breathing = "Otjimaniyada itarib nafas chiqaring, T-holatda nafas oling.",
+        commonMistakes = listOf("Yuqori qo‘lni orqaga haddan tashqari tashlash."),
+        correctVsWrong = "To‘g‘ri: Qo‘llar bitta vertikal chiziqda, tos barqaror." to
+            "Noto‘g‘ri: Tos pastga osilib qoladi.",
+        safetyNotes = "Yelka barqarorligini oshiradi.",
+        easierId = "pushup_spiderman",
+        harderId = "pushup_t"
+    ),
+    Exercise(
+        id = "pushup_clap",
+        nameUz = "Qarsakli otjimaniya",
+        nameEn = "Clap Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 6,
+        defaultRestSeconds = 105,
+        startPosition = "Oddiy otjimaniya holati, yumshoq gilamcha ustida.",
+        steps = listOf(
+            "Nazorat bilan pastga tushing.",
+            "Polni portlovchi kuch bilan itarib havoda kaftlar bilan qarsak chaling.",
+            "Tirsaklarni biroz bukilgan holda yumshoq qo‘ning."
+        ),
+        breathing = "Itarish paytida qisqa kuchli nafas chiqaring.",
+        commonMistakes = listOf("Qattiq tirsaklar bilan qo‘nish.", "Charchaganda davom etish."),
+        correctVsWrong = "To‘g‘ri: Yumshoq qo‘nish, qorin tarang." to
+            "Noto‘g‘ri: Qattiq urilish va bel bukilishi.",
+        safetyNotes = "Faqat bilak va yelka og‘riqsiz bo‘lganda, to‘liq tetik holatda bajaring.",
+        easierId = "pushup_explosive",
+        harderId = null
+    ),
+    Exercise(
+        id = "pushup_explosive",
+        nameUz = "Portlovchi otjimaniya",
+        nameEn = "Explosive Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 8,
+        defaultRestSeconds = 90,
+        startPosition = "Oddiy otjimaniya holati.",
+        steps = listOf(
+            "Sekin pastga tushing.",
+            "Maksimal tezlikda polni itarib, kaftlar poldan 3–5 sm uzilsin (qarsaksiz).",
+            "Yumshoq qo‘nib, keyingi takrorga tayyorlaning."
+        ),
+        breathing = "Portlovchi ko‘tarilishda nafas chiqaring.",
+        commonMistakes = listOf("Qo‘nishda tirsaklarni qulflab qo‘yish."),
+        correctVsWrong = "To‘g‘ri: Tirsaklar amortizatsiya qiladi." to
+            "Noto‘g‘ri: Qattiq zarba bilan qo‘nish.",
+        safetyNotes = "Qarsakli otjimaniyadan oldingi xavfsiz qadam.",
+        easierId = "pushup_standard",
+        harderId = "pushup_clap"
+    ),
+    Exercise(
+        id = "pushup_typewriter",
+        nameUz = "Typewriter otjimaniya",
+        nameEn = "Typewriter Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 6,
+        defaultRestSeconds = 90,
+        startPosition = "Kaftlar keng, kamonchi holatida.",
+        steps = listOf(
+            "Pastga tushib ko‘krakni bir qo‘l tomonga yaqinlashtiring.",
+            "Pastki balandlikda qolib, ko‘krakni gorizontal chiziq bo‘ylab ikkinchi qo‘lga siljiting.",
+            "So‘ngra yuqoriga itariling."
+        ),
+        breathing = "Siljish davomida tekis nafas oling, yuqoriga chiqishda chiqaring.",
+        commonMistakes = listOf("O‘tish paytida tosni yuqoriga ko‘tarib yuborish."),
+        correctVsWrong = "To‘g‘ri: Pastki balandlik bir xil saqlanadi." to
+            "Noto‘g‘ri: Ko‘krak tepaga ko‘tarilib o‘tadi.",
+        safetyNotes = "Kuchli ko‘krak va yelka nazorati talab qiladi.",
+        easierId = "pushup_archer",
+        harderId = "pushup_one_arm_elevated"
+    ),
+    Exercise(
+        id = "pushup_eccentric",
+        nameUz = "Sekin tushiladigan otjimaniya",
+        nameEn = "Slow Eccentric Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 75,
+        startPosition = "Oddiy otjimaniya holati.",
+        steps = listOf(
+            "3–4 soniya sanab juda sekin pastga tushing.",
+            "Pastki nuqtada 1 soniya nazorat qiling.",
+            "Kuchli va ravon harakatda yuqoriga ko‘tariling."
+        ),
+        breathing = "Sekin tushishda chuqur nafas oling, itarishda chiqaring.",
+        commonMistakes = listOf("Oxirgi santimetrlarda keskin tashlab yuborish."),
+        correctVsWrong = "To‘g‘ri: Bir tekis 3-1-1 ritmi." to
+            "Noto‘g‘ri: Tez tushib ketish.",
+        safetyNotes = "Mushak o‘sishi va texnikani mustahkamlash uchun ideal.",
+        easierId = "pushup_standard",
+        harderId = "pushup_paused"
+    ),
+    Exercise(
+        id = "pushup_paused",
+        nameUz = "Pauzali otjimaniya",
+        nameEn = "Paused Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 75,
+        startPosition = "Oddiy otjimaniya holati.",
+        steps = listOf(
+            "Ko‘krakni poldan 3 sm balandlikka tushiring.",
+            "Polga yotib olmagan holda taranglikda 2 soniya pauza qiling.",
+            "Inersiyasiz kuch bilan yuqoriga itaring."
+        ),
+        breathing = "Pauzada nafasni ushlab qolmang, ko‘tarilishda chiqaring.",
+        commonMistakes = listOf("Pauzada ko‘krakni polga qo‘yib bo‘shashish."),
+        correctVsWrong = "To‘g‘ri: Mushak tarangligida to‘liq 2 soniya to‘xtash." to
+            "Noto‘g‘ri: Yerga yotib dam olish.",
+        safetyNotes = "Pastki nuqtadan itarish kuchini sezilarli oshiradi.",
+        easierId = "pushup_eccentric",
+        harderId = "pushup_band"
+    ),
+    Exercise(
+        id = "pushup_band",
+        nameUz = "Rezina tasma bilan otjimaniya",
+        nameEn = "Resistance Band Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.SHOULDERS),
+        secondaryMuscles = listOf(MuscleGroup.ABS),
+        usesBand = true,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 10,
+        defaultRestSeconds = 90,
+        startPosition = "Rezina tasma kuraklar ustidan o‘tkazilgan, uchlari kaftlar ostida polga bosib ushlangan.",
+        steps = listOf(
+            "Tasmani bo‘yin sohasiga qo‘ymang — u kuraklar o‘rtasida tursin.",
+            "Sekin pastga tushing.",
+            "Yuqoriga itarilayotganda tasma qarshiligini yengib tirsaklarni to‘liq yozing."
+        ),
+        breathing = "Tushishda nafas oling, yuqoriga siqishda nafas chiqaring.",
+        commonMistakes = listOf("Tasma uchlarini kaft ostida mahkam tutmaslik (sirpanishi mumkin)."),
+        correctVsWrong = "To‘g‘ri: Tasma kurakda va bosh barmoq bilan mahkam bosilgan." to
+            "Noto‘g‘ri: Tasma bo‘yinga sirpanib ketadi.",
+        safetyNotes = "Ishlatishdan oldin tasmani tekshiring va bosh barmoq ostiga mahkamlang.",
+        easierId = "pushup_standard",
+        harderId = "pushup_archer"
+    ),
+    Exercise(
+        id = "pushup_one_arm_assisted",
+        nameUz = "Yordamchi tayanch bilan bir qo‘lli otjimaniya",
+        nameEn = "Assisted One-Arm Push-Up",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.TRICEPS, MuscleGroup.ABS),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = true,
+        difficulty = Difficulty.ADVANCED,
+        unit = ExerciseUnit.REPS_PER_SIDE,
+        defaultSets = 3,
+        defaultReps = 5,
+        defaultRestSeconds = 90,
+        startPosition = "Asosiy qo‘l ko‘krak ostida, yordamchi qo‘l yon tomonda barmoq uchida yoki baland blokda.",
+        steps = listOf(
+            "Asosiy yukning 75–85% qismini markazdagi qo‘lga bering.",
+            "Yordamchi qo‘l faqat muvozanatni saqlasin.",
+            "To‘liq nazorat bilan pastga tushib ko‘tariling."
+        ),
+        breathing = "Tushishda nafas oling, itarishda chiqaring.",
+        commonMistakes = listOf("Yordamchi qo‘l bilan ham bir xil itarish."),
+        correctVsWrong = "To‘g‘ri: Yordamchi qo‘l minimal yordam beradi." to
+            "Noto‘g‘ri: Oddiy notekis otjimaniyaga aylanadi.",
+        safetyNotes = "Bir qo‘lli otjimaniyadan oldingi yakuniy qadam.",
+        easierId = "pushup_one_arm_elevated",
+        harderId = "pushup_one_arm"
+    ),
+    Exercise(
+        id = "pushup_weight_shift",
+        nameUz = "Og‘irlikni bir qo‘lga o‘tkazish",
+        nameEn = "Plank Weight Shift Push-Up Prep",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST, MuscleGroup.SHOULDERS, MuscleGroup.ABS),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS),
+        usesBand = false,
+        isPushUp = true,
+        isAdvanced = false,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 12,
+        defaultRestSeconds = 60,
+        startPosition = "Yuqori plank holatida, kaftlar yelkadan biroz keng.",
+        steps = listOf(
+            "Gavdani o‘ng qo‘l tomonga sekin siljitib, o‘ng yelkada yukni his qiling.",
+            "Markazga qayting va chap tomonga siljiting.",
+            "Tosni burmasdan tekis saqlang."
+        ),
+        breathing = "Siljishlarda ravon nafas oling.",
+        commonMistakes = listOf("Belni osiltirib tez tebranish."),
+        correctVsWrong = "To‘g‘ri: Sekin, nazoratli yon siljish." to
+            "Noto‘g‘ri: Tos chayqaladi.",
+        safetyNotes = "Bir qo‘lli otjimaniya akademiyasining 2-bosqichi.",
+        easierId = "pushup_standard",
+        harderId = "pushup_staggered"
+    ),
+
+    // ==================== ADDITIONAL CHEST EXERCISES ====================
+    Exercise(
+        id = "band_chest_press",
+        nameUz = "Rezina tasma bilan ko‘krak pressi",
+        nameEn = "Resistance Band Chest Press",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.SHOULDERS),
+        usesBand = true,
+        difficulty = Difficulty.BEGINNER,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 14,
+        defaultRestSeconds = 60,
+        startPosition = "Tasma kuraklar ortidan o‘tkazilgan, tik holda yoki bir oyoq oldinda muvozanatda turing.",
+        steps = listOf(
+            "Qo‘llarni ko‘krak balandligida oldinga to‘g‘ri siqing.",
+            "Yuqori nuqtada ko‘krakni 1 soniya qising.",
+            "Nazorat bilan tirsaklarni orqaga qaytaring."
+        ),
+        breathing = "Oldinga itarishda nafas chiqaring, qaytishda nafas oling.",
+        commonMistakes = listOf("Yelkalarni quloqqa ko‘tarish.", "Tasma qo‘ltiq ostidan sirpanishi."),
+        correctVsWrong = "To‘g‘ri: Kuraklar pastda, tasma kurak markazida." to
+            "Noto‘g‘ri: Yelkalar oldinga bukiladi.",
+        safetyNotes = "Tasmani bo‘yinga yaqin qo‘ymang.",
+        easierId = "pushup_wall",
+        harderId = "band_chest_fly"
+    ),
+    Exercise(
+        id = "band_chest_fly",
+        nameUz = "Rezina tasma bilan qo‘llarni yoyish",
+        nameEn = "Resistance Band Chest Fly",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS),
+        usesBand = true,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 15,
+        defaultRestSeconds = 60,
+        startPosition = "Tasma kurak ortida, qo‘llar ikki yonda tirsaklar yengil bukilgan.",
+        steps = listOf(
+            "Katta daraxtni quchoqlagandek qo‘llarni ko‘krak markaziga yaqinlashtiring.",
+            "Ichki ko‘krak mushagini 1 soniya qising.",
+            "Ko‘krak cho‘zilishini his qilib boshlang‘ich holatga qayting."
+        ),
+        breathing = "Yaqinlashtirishda nafas chiqaring, ochishda oling.",
+        commonMistakes = listOf("Tirsaklarni butunlay to‘g‘ri tutib bo‘g‘imga bosim berish."),
+        correctVsWrong = "To‘g‘ri: Tirsaklarda 15° yengil bukilish saqlanadi." to
+            "Noto‘g‘ri: Qo‘llar press kabi bukilib ketadi.",
+        safetyNotes = "Yelka oldida og‘riq bo‘lsa, qo‘llarni orqaga haddan tashqari ochmang.",
+        easierId = "band_chest_press",
+        harderId = "pushup_band"
+    ),
+    Exercise(
+        id = "floor_dip_chest",
+        nameUz = "Tayanchda chuqur itarish (Ko‘krak-Triceps)",
+        nameEn = "Bench Chest Dip",
+        category = MuscleGroup.CHEST,
+        primaryMuscles = listOf(MuscleGroup.TRICEPS, MuscleGroup.CHEST),
+        secondaryMuscles = listOf(MuscleGroup.SHOULDERS),
+        usesBand = false,
+        difficulty = Difficulty.INTERMEDIATE,
+        unit = ExerciseUnit.REPS,
+        defaultSets = 3,
+        defaultReps = 12,
+        defaultRestSeconds = 75,
+        startPosition = "Kaftlar orqadagi mustahkam skameykada, oyoqlar oldinda tovonga tayangan.",
+        steps = listOf(
+            "Ko‘krakni biroz oldinga egib tirsaklarni orqaga buking.",
+            "Yelka burchagi 90° ga yetganda to‘xtang.",
+            "To‘liq yuqoriga itariling."
+        ),
+        breathing = "Tushishda nafas oling, ko‘tarilishda chiqaring.",
+        commonMistakes = listOf("Juda chuqur tushib yelkani oldinga chiqarish."),
+        correctVsWrong = "To‘g‘ri: Tirsaklar 90° gacha bukiladi." to
+            "Noto‘g‘ri: Tos skameykadan uzoqlashib ketadi.",
+        safetyNotes = "Yelkada qisilish bo‘lsa chuqurlikni kamaytiring.",
+        easierId = "bench_dips",
+        harderId = "pushup_close"
+    )
+)

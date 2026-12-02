@@ -1,0 +1,3945 @@
+[
+  {
+    "numericId": 1,
+    "id": "pushup_standard",
+    "slug": "pushup-standard",
+    "nameUz": "Oddiy otjimaniya",
+    "nameEn": "Standard Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-standard/start.webp",
+    "finishImageAsset": "exercises/pushup-standard/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 2,
+    "id": "pushup_wide",
+    "slug": "pushup-wide",
+    "nameUz": "Keng qo‘lli otjimaniya",
+    "nameEn": "Wide-Grip Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-wide/start.webp",
+    "finishImageAsset": "exercises/pushup-wide/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4
+    ],
+    "secondaryMuscleIds": [
+      2,
+      5,
+      9
+    ],
+    "primaryMuscles": [
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "TRICEPS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 3,
+    "id": "pushup_close",
+    "slug": "pushup-close",
+    "nameUz": "Tor qo‘lli otjimaniya",
+    "nameEn": "Close-Grip Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-close/start.webp",
+    "finishImageAsset": "exercises/pushup-close/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "TRICEPS",
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 4,
+    "id": "pushup_diamond",
+    "slug": "pushup-diamond",
+    "nameUz": "Olmos otjimaniya",
+    "nameEn": "Diamond Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-diamond/start.webp",
+    "finishImageAsset": "exercises/pushup-diamond/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "TRICEPS",
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 5,
+    "id": "pushup_archer",
+    "slug": "pushup-archer",
+    "nameUz": "Kamonchi otjimaniya",
+    "nameEn": "Archer Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-archer/start.webp",
+    "finishImageAsset": "exercises/pushup-archer/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 6,
+    "id": "pushup_one_arm",
+    "slug": "pushup-one-arm",
+    "nameUz": "Bir qo‘lda otjimaniya",
+    "nameEn": "One-Arm Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-one-arm/start.webp",
+    "finishImageAsset": "exercises/pushup-one-arm/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      5,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9,
+      13
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "FOREARMS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 7,
+    "id": "pushup_one_arm_elevated",
+    "slug": "pushup-one-arm-elevated",
+    "nameUz": "Tayanchda bir qo‘lli otjimaniya",
+    "nameEn": "Elevated One-Arm Push-Up",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      5,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 8,
+    "id": "pushup_knee",
+    "slug": "pushup-knee",
+    "nameUz": "Tizzada otjimaniya",
+    "nameEn": "Knee Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-knee/start.webp",
+    "finishImageAsset": "exercises/pushup-knee/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 9,
+    "id": "pushup_wall",
+    "slug": "pushup-wall",
+    "nameUz": "Devorga tayangan otjimaniya",
+    "nameEn": "Wall Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-wall/start.webp",
+    "finishImageAsset": "exercises/pushup-wall/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      9
+    ],
+    "secondaryMuscleIds": [
+      5
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 10,
+    "id": "pushup_incline",
+    "slug": "pushup-incline",
+    "nameUz": "Baland tayanchda otjimaniya",
+    "nameEn": "Incline Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-incline/start.webp",
+    "finishImageAsset": "exercises/pushup-incline/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 11,
+    "id": "pushup_decline",
+    "slug": "pushup-decline",
+    "nameUz": "Oyoqlar balandlikda otjimaniya",
+    "nameEn": "Decline Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-decline/start.webp",
+    "finishImageAsset": "exercises/pushup-decline/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      5,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 12,
+    "id": "pushup_pike",
+    "slug": "pushup-pike",
+    "nameUz": "Pike otjimaniya",
+    "nameEn": "Pike Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-pike/start.webp",
+    "finishImageAsset": "exercises/pushup-pike/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      4,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "CHEST",
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 13,
+    "id": "pushup_hindu",
+    "slug": "pushup-hindu",
+    "nameUz": "Hindu otjimaniya",
+    "nameEn": "Hindu Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-hindu/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      8,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      3,
+      5,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "CHEST",
+      "LOWER_BACK"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "ABS"
+    ],
+    "sources": [
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Image: Imobard via wger.de"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 14,
+    "id": "pushup_dive_bomber",
+    "slug": "pushup-dive-bomber",
+    "nameUz": "Dive bomber otjimaniya",
+    "nameEn": "Dive Bomber Push-Up",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      12,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "BACK",
+      "ABS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 15,
+    "id": "pushup_pseudo_planche",
+    "slug": "pushup-pseudo-planche",
+    "nameUz": "Pseudo planche otjimaniya",
+    "nameEn": "Pseudo Planche Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-pseudo-planche/start.webp",
+    "finishImageAsset": "exercises/pushup-pseudo-planche/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      9,
+      13
+    ],
+    "secondaryMuscleIds": [
+      3,
+      5,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "FOREARMS",
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 16,
+    "id": "pushup_spiderman",
+    "slug": "pushup-spiderman",
+    "nameUz": "Spiderman otjimaniya",
+    "nameEn": "Spiderman Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-spiderman/start.webp",
+    "finishImageAsset": "exercises/pushup-spiderman/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      5,
+      10
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "QUADS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 17,
+    "id": "pushup_staggered",
+    "slug": "pushup-staggered",
+    "nameUz": "Staggered otjimaniya",
+    "nameEn": "Staggered Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-staggered/start.webp",
+    "finishImageAsset": "exercises/pushup-staggered/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 18,
+    "id": "pushup_t",
+    "slug": "pushup-t",
+    "nameUz": "T-otjimaniya",
+    "nameEn": "T-Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-t/start.webp",
+    "finishImageAsset": "exercises/pushup-t/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      3,
+      4,
+      6,
+      9,
+      14
+    ],
+    "secondaryMuscleIds": [
+      5,
+      12
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "SHOULDERS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "BACK"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 19,
+    "id": "pushup_clap",
+    "slug": "pushup-clap",
+    "nameUz": "Qarsakli otjimaniya",
+    "nameEn": "Clap Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-clap/start.webp",
+    "finishImageAsset": "exercises/pushup-clap/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 20,
+    "id": "pushup_explosive",
+    "slug": "pushup-explosive",
+    "nameUz": "Portlovchi otjimaniya",
+    "nameEn": "Explosive Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-explosive/start.webp",
+    "finishImageAsset": "exercises/pushup-explosive/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 21,
+    "id": "pushup_typewriter",
+    "slug": "pushup-typewriter",
+    "nameUz": "Typewriter otjimaniya",
+    "nameEn": "Typewriter Push-Up",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 22,
+    "id": "pushup_eccentric",
+    "slug": "pushup-eccentric",
+    "nameUz": "Sekin tushiladigan otjimaniya",
+    "nameEn": "Slow Eccentric Push-Up",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 23,
+    "id": "pushup_paused",
+    "slug": "pushup-paused",
+    "nameUz": "Pauzali otjimaniya",
+    "nameEn": "Paused Push-Up",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      3,
+      6,
+      9,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "ABS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 24,
+    "id": "pushup_band",
+    "slug": "pushup-band",
+    "nameUz": "Rezina tasma bilan otjimaniya",
+    "nameEn": "Resistance Band Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-band/start.webp",
+    "finishImageAsset": "exercises/pushup-band/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 25,
+    "id": "pushup_one_arm_assisted",
+    "slug": "pushup-one-arm-assisted",
+    "nameUz": "Yordamchi tayanch bilan bir qo‘lli otjimaniya",
+    "nameEn": "Assisted One-Arm Push-Up",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      5,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 26,
+    "id": "pushup_weight_shift",
+    "slug": "pushup-weight-shift",
+    "nameUz": "Og‘irlikni bir qo‘lga o‘tkazish",
+    "nameEn": "Plank Weight Shift Push-Up Prep",
+    "animationAsset": null,
+    "startImageAsset": "exercises/pushup-weight-shift/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      3,
+      4,
+      6,
+      9,
+      14
+    ],
+    "secondaryMuscleIds": [
+      5
+    ],
+    "primaryMuscles": [
+      "CHEST",
+      "SHOULDERS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 27,
+    "id": "band_chest_press",
+    "slug": "band-chest-press",
+    "nameUz": "Rezina tasma bilan ko‘krak pressi",
+    "nameEn": "Resistance Band Chest Press",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-chest-press/start.webp",
+    "finishImageAsset": "exercises/band-chest-press/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4
+    ],
+    "secondaryMuscleIds": [
+      2,
+      5,
+      9
+    ],
+    "primaryMuscles": [
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 28,
+    "id": "band_chest_fly",
+    "slug": "band-chest-fly",
+    "nameUz": "Rezina tasma bilan qo‘llarni yoyish",
+    "nameEn": "Resistance Band Chest Fly",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-chest-fly/start.webp",
+    "finishImageAsset": "exercises/band-chest-fly/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 29,
+    "id": "floor_dip_chest",
+    "slug": "floor-dip-chest",
+    "nameUz": "Tayanchda chuqur itarish (Ko‘krak-Triceps)",
+    "nameEn": "Bench Chest Dip",
+    "animationAsset": "exercises/floor-dip-chest/animation.mp4",
+    "startImageAsset": "exercises/floor-dip-chest/start.webp",
+    "finishImageAsset": "exercises/floor-dip-chest/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "TRICEPS",
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "Free Exercise DB",
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0",
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)",
+      "Video: Goulart via wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 30,
+    "id": "band_shoulder_press",
+    "slug": "band-shoulder-press",
+    "nameUz": "Rezina tasma bilan yuqoriga press",
+    "nameEn": "Resistance Band Shoulder Press",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-shoulder-press/start.webp",
+    "finishImageAsset": "exercises/band-shoulder-press/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      5,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "TRICEPS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 31,
+    "id": "band_lateral_raise",
+    "slug": "band-lateral-raise",
+    "nameUz": "Yon tomonga ko‘tarish",
+    "nameEn": "Band Lateral Raise",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-lateral-raise/start.webp",
+    "finishImageAsset": "exercises/band-lateral-raise/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9
+    ],
+    "secondaryMuscleIds": [
+      13
+    ],
+    "primaryMuscles": [
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 32,
+    "id": "band_front_raise",
+    "slug": "band-front-raise",
+    "nameUz": "Oldinga ko‘tarish",
+    "nameEn": "Band Front Raise",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9
+    ],
+    "secondaryMuscleIds": [
+      4
+    ],
+    "primaryMuscles": [
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "CHEST"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 33,
+    "id": "band_pull_apart",
+    "slug": "band-pull-apart",
+    "nameUz": "Rezina tasmani ikki yonga tortish",
+    "nameEn": "Band Pull-Apart",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-pull-apart/start.webp",
+    "finishImageAsset": "exercises/band-pull-apart/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      13
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 34,
+    "id": "band_upright_row",
+    "slug": "band-upright-row",
+    "nameUz": "Rezina bilan iyakkacha tortish",
+    "nameEn": "Band Upright Row",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-upright-row/start.webp",
+    "finishImageAsset": "exercises/band-upright-row/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      1,
+      13
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "BICEPS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 35,
+    "id": "band_face_pull",
+    "slug": "band-face-pull",
+    "nameUz": "Rezina bilan yuzga tortish (Face Pull)",
+    "nameEn": "Band Face Pull",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-face-pull/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      13
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "sources": [
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Image: 54str via wger.de"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 36,
+    "id": "wall_handstand_hold",
+    "slug": "wall-handstand-hold",
+    "nameUz": "Devorga tayangan holda qo‘lda turish",
+    "nameEn": "Wall Handstand Hold",
+    "animationAsset": null,
+    "startImageAsset": "exercises/wall-handstand-hold/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      5,
+      9
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      13,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "ABS",
+      "FOREARMS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 37,
+    "id": "pike_shoulder_shrug",
+    "slug": "pike-shoulder-shrug",
+    "nameUz": "Pike holatida yelka itarish",
+    "nameEn": "Pike Scapular Shrug",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 38,
+    "id": "band_biceps_curl",
+    "slug": "band-biceps-curl",
+    "nameUz": "Rezina bilan biceps bukish",
+    "nameEn": "Resistance Band Biceps Curl",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-biceps-curl/start.webp",
+    "finishImageAsset": "exercises/band-biceps-curl/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      1,
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "BICEPS"
+    ],
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 39,
+    "id": "band_hammer_curl",
+    "slug": "band-hammer-curl",
+    "nameUz": "Bolg‘acha usulida bukish (Hammer Curl)",
+    "nameEn": "Band Hammer Curl",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      1,
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 40,
+    "id": "band_concentration_curl",
+    "slug": "band-concentration-curl",
+    "nameUz": "O‘tirib konsentratsion biceps bukish",
+    "nameEn": "Band Concentration Curl",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      1,
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "BICEPS"
+    ],
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 41,
+    "id": "band_reverse_curl",
+    "slug": "band-reverse-curl",
+    "nameUz": "Teskari tutqichda bilak-biceps bukish",
+    "nameEn": "Band Reverse Curl",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      1,
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "FOREARMS",
+      "BICEPS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 42,
+    "id": "isometric_towel_curl",
+    "slug": "isometric-towel-curl",
+    "nameUz": "Sochiq bilan izometrik biceps tortish",
+    "nameEn": "Isometric Towel Curl",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      1,
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 43,
+    "id": "band_triceps_extension",
+    "slug": "band-triceps-extension",
+    "nameUz": "Rezina bilan bosh ortidan triceps yozish",
+    "nameEn": "Band Overhead Triceps Extension",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-triceps-extension/start.webp",
+    "finishImageAsset": "exercises/band-triceps-extension/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      5
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 44,
+    "id": "band_triceps_kickback",
+    "slug": "band-triceps-kickback",
+    "nameUz": "Rezina bilan orqaga triceps yozish",
+    "nameEn": "Band Triceps Kickback",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      5
+    ],
+    "secondaryMuscleIds": [
+      9,
+      12
+    ],
+    "primaryMuscles": [
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 45,
+    "id": "bench_dips",
+    "slug": "bench-dips",
+    "nameUz": "Tayanchda orqaga tushish (Triceps Dips)",
+    "nameEn": "Bench Triceps Dip",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bench-dips/start.webp",
+    "finishImageAsset": "exercises/bench-dips/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      5
+    ],
+    "secondaryMuscleIds": [
+      2,
+      4,
+      9
+    ],
+    "primaryMuscles": [
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "CHEST"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 46,
+    "id": "bodyweight_triceps_ext",
+    "slug": "bodyweight-triceps-ext",
+    "nameUz": "Polda tana vazni bilan triceps yozish",
+    "nameEn": "Bodyweight Triceps Extension",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bodyweight-triceps-ext/start.webp",
+    "finishImageAsset": "exercises/bodyweight-triceps-ext/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      5
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 47,
+    "id": "band_wrist_curl",
+    "slug": "band-wrist-curl",
+    "nameUz": "Rezina bilan bilak bukish",
+    "nameEn": "Band Wrist Curl",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "FOREARMS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 48,
+    "id": "plank_shoulder_taps_forearm",
+    "slug": "plank-shoulder-taps-forearm",
+    "nameUz": "Plankda yelka va bilak tayanchi",
+    "nameEn": "Plank Shoulder Taps",
+    "animationAsset": null,
+    "startImageAsset": "exercises/plank-shoulder-taps-forearm/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      13,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "FOREARMS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Image: clafal via wger.de"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 49,
+    "id": "finger_pushup_prep",
+    "slug": "finger-pushup-prep",
+    "nameUz": "Barmoq uchida tayanch tayyorgarligi",
+    "nameEn": "Knee Finger-Tip Push-Up Prep",
+    "animationAsset": null,
+    "startImageAsset": "exercises/finger-pushup-prep/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      13
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "FOREARMS",
+      "CHEST"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Image: wger community via wger.de"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 50,
+    "id": "band_bent_over_row",
+    "slug": "band-bent-over-row",
+    "nameUz": "Rezina bilan egilib tortish",
+    "nameEn": "Band Bent-Over Row",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-bent-over-row/start.webp",
+    "finishImageAsset": "exercises/band-bent-over-row/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      1,
+      8,
+      13
+    ],
+    "primaryMuscles": [
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "BICEPS",
+      "LOWER_BACK"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 51,
+    "id": "band_seated_row",
+    "slug": "band-seated-row",
+    "nameUz": "O‘tirib rezina tortish",
+    "nameEn": "Seated Band Row",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      1,
+      13
+    ],
+    "primaryMuscles": [
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 52,
+    "id": "band_lat_pulldown",
+    "slug": "band-lat-pulldown",
+    "nameUz": "Rezina bilan yuqoridan tortish",
+    "nameEn": "Standing Band Lat Pulldown",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      1,
+      2,
+      13
+    ],
+    "primaryMuscles": [
+      "BACK"
+    ],
+    "secondaryMuscles": [
+      "BICEPS",
+      "SHOULDERS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 53,
+    "id": "prone_y_t_w_raises",
+    "slug": "prone-y-t-w-raises",
+    "nameUz": "Yotib Y-T-W kurak ko‘tarish",
+    "nameEn": "Prone Y-T-W Raises",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      8
+    ],
+    "primaryMuscles": [
+      "BACK",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "LOWER_BACK"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 54,
+    "id": "reverse_snow_angel",
+    "slug": "reverse-snow-angel",
+    "nameUz": "Teskari qor farishtasi (Orqa)",
+    "nameEn": "Reverse Snow Angel",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      2
+    ],
+    "primaryMuscles": [
+      "BACK",
+      "LOWER_BACK"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 55,
+    "id": "superman_hold",
+    "slug": "superman-hold",
+    "nameUz": "Supermen holati",
+    "nameEn": "Superman Hold",
+    "animationAsset": null,
+    "startImageAsset": "exercises/superman-hold/start.webp",
+    "finishImageAsset": "exercises/superman-hold/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      12
+    ],
+    "secondaryMuscleIds": [
+      9
+    ],
+    "primaryMuscles": [
+      "LOWER_BACK",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 56,
+    "id": "bird_dog",
+    "slug": "bird-dog",
+    "nameUz": "Bird-Dog (Qarama-qarshi qo‘l-oyoq)",
+    "nameEn": "Bird-Dog",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bird-dog/start.webp",
+    "finishImageAsset": "exercises/bird-dog/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      8,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "LOWER_BACK",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 57,
+    "id": "band_good_morning",
+    "slug": "band-good-morning",
+    "nameUz": "Rezina bilan 'Xayrli tong' (Bel-Son orqasi)",
+    "nameEn": "Band Good Morning",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-good-morning/start.webp",
+    "finishImageAsset": "exercises/band-good-morning/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      11,
+      12
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "LOWER_BACK",
+      "HAMSTRINGS"
+    ],
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 58,
+    "id": "plank",
+    "slug": "plank",
+    "nameUz": "Plank",
+    "nameEn": "Forearm Plank",
+    "animationAsset": null,
+    "startImageAsset": "exercises/plank/start.webp",
+    "finishImageAsset": "exercises/plank/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      8,
+      9,
+      12
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "LOWER_BACK"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 59,
+    "id": "reverse_crunch",
+    "slug": "reverse-crunch",
+    "nameUz": "Teskari burilish (Reverse Crunch)",
+    "nameEn": "Reverse Crunch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/reverse-crunch/start.webp",
+    "finishImageAsset": "exercises/reverse-crunch/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 60,
+    "id": "crunch",
+    "slug": "crunch",
+    "nameUz": "Klassik press burilishi",
+    "nameEn": "Abdominal Crunch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/crunch/start.webp",
+    "finishImageAsset": "exercises/crunch/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 61,
+    "id": "bicycle_crunch",
+    "slug": "bicycle-crunch",
+    "nameUz": "Velosiped pressi",
+    "nameEn": "Bicycle Crunch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bicycle-crunch/start.webp",
+    "finishImageAsset": "exercises/bicycle-crunch/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      10
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "QUADS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 62,
+    "id": "leg_raises",
+    "slug": "leg-raises",
+    "nameUz": "Yotib oyoqlarni ko‘tarish",
+    "nameEn": "Lying Leg Raises",
+    "animationAsset": null,
+    "startImageAsset": "exercises/leg-raises/start.webp",
+    "finishImageAsset": "exercises/leg-raises/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      10
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "QUADS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 63,
+    "id": "dead_bug",
+    "slug": "dead-bug",
+    "nameUz": "O‘lik qo‘ng‘iz (Dead Bug)",
+    "nameEn": "Dead Bug",
+    "animationAsset": null,
+    "startImageAsset": "exercises/dead-bug/start.webp",
+    "finishImageAsset": "exercises/dead-bug/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      8,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "ABS",
+      "LOWER_BACK"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 64,
+    "id": "mountain_climbers",
+    "slug": "mountain-climbers",
+    "nameUz": "Alpinist (Mountain Climbers)",
+    "nameEn": "Mountain Climbers",
+    "animationAsset": null,
+    "startImageAsset": "exercises/mountain-climbers/start.webp",
+    "finishImageAsset": "exercises/mountain-climbers/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "ABS",
+      "FULL_BODY"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "QUADS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 65,
+    "id": "side_plank",
+    "slug": "side-plank",
+    "nameUz": "Yon plank",
+    "nameEn": "Side Plank",
+    "animationAsset": null,
+    "startImageAsset": "exercises/side-plank/start.webp",
+    "finishImageAsset": "exercises/side-plank/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      8,
+      9
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "GLUTES"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 66,
+    "id": "russian_twist",
+    "slug": "russian-twist",
+    "nameUz": "O‘tirib yon burilish (Russian Twist)",
+    "nameEn": "Russian Twist",
+    "animationAsset": null,
+    "startImageAsset": "exercises/russian-twist/start.webp",
+    "finishImageAsset": "exercises/russian-twist/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      8,
+      12
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "LOWER_BACK"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 67,
+    "id": "hollow_body_hold",
+    "slug": "hollow-body-hold",
+    "nameUz": "Botiq tana holati (Hollow Hold)",
+    "nameEn": "Hollow Body Hold",
+    "animationAsset": null,
+    "startImageAsset": "exercises/hollow-body-hold/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      10
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "QUADS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 68,
+    "id": "band_pallof_press",
+    "slug": "band-pallof-press",
+    "nameUz": "Rezina bilan Pallof press (Antirotatsiya)",
+    "nameEn": "Band Pallof Press",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-pallof-press/start.webp",
+    "finishImageAsset": "exercises/band-pallof-press/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      8,
+      9
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "GLUTES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 69,
+    "id": "band_woodchopper",
+    "slug": "band-woodchopper",
+    "nameUz": "Rezina bilan diagonal burilish (Woodchopper)",
+    "nameEn": "Band Woodchopper",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      8,
+      9
+    ],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "GLUTES"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 70,
+    "id": "band_kneeling_crunch",
+    "slug": "band-kneeling-crunch",
+    "nameUz": "Tizzalab rezina bilan press bukish",
+    "nameEn": "Band Kneeling Crunch",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "ABS"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 71,
+    "id": "bodyweight_squat",
+    "slug": "bodyweight-squat",
+    "nameUz": "O‘tirib-turish (Squat)",
+    "nameEn": "Bodyweight Squat",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bodyweight-squat/start.webp",
+    "finishImageAsset": "exercises/bodyweight-squat/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      10
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      7,
+      14,
+      15
+    ],
+    "primaryMuscles": [
+      "QUADS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "ABS",
+      "CALVES"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 72,
+    "id": "band_squat",
+    "slug": "band-squat",
+    "nameUz": "Rezina tasma bilan o‘tirib-turish",
+    "nameEn": "Resistance Band Squat",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-squat/start.webp",
+    "finishImageAsset": "exercises/band-squat/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      10
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      12,
+      14
+    ],
+    "primaryMuscles": [
+      "QUADS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "ABS",
+      "LOWER_BACK"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 73,
+    "id": "reverse_lunge",
+    "slug": "reverse-lunge",
+    "nameUz": "Orqaga qadam tashlash (Reverse Lunge)",
+    "nameEn": "Reverse Lunge",
+    "animationAsset": null,
+    "startImageAsset": "exercises/reverse-lunge/start.webp",
+    "finishImageAsset": "exercises/reverse-lunge/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      10
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      11,
+      14
+    ],
+    "primaryMuscles": [
+      "QUADS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "ABS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 74,
+    "id": "bulgarian_split_squat",
+    "slug": "bulgarian-split-squat",
+    "nameUz": "Bir oyoq tayanchda o‘tirib-turish",
+    "nameEn": "Bulgarian Split Squat",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bulgarian-split-squat/start.webp",
+    "finishImageAsset": "exercises/bulgarian-split-squat/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      10
+    ],
+    "secondaryMuscleIds": [
+      11
+    ],
+    "primaryMuscles": [
+      "QUADS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "HAMSTRINGS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 75,
+    "id": "wall_sit",
+    "slug": "wall-sit",
+    "nameUz": "Devorga suyanib o‘tirish (Wall Sit)",
+    "nameEn": "Wall Sit",
+    "animationAsset": null,
+    "startImageAsset": "exercises/wall-sit/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      10
+    ],
+    "secondaryMuscleIds": [
+      8
+    ],
+    "primaryMuscles": [
+      "QUADS"
+    ],
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 76,
+    "id": "jump_squat",
+    "slug": "jump-squat",
+    "nameUz": "Sakrab o‘tirib-turish",
+    "nameEn": "Jump Squat",
+    "animationAsset": null,
+    "startImageAsset": "exercises/jump-squat/start.webp",
+    "finishImageAsset": "exercises/jump-squat/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      7,
+      8,
+      10,
+      15
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "QUADS",
+      "GLUTES",
+      "CALVES"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 77,
+    "id": "cossack_squat",
+    "slug": "cossack-squat",
+    "nameUz": "Yonga o‘tirish (Cossack Squat)",
+    "nameEn": "Cossack Squat",
+    "animationAsset": null,
+    "startImageAsset": "exercises/cossack-squat/start.webp",
+    "finishImageAsset": "exercises/cossack-squat/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      10
+    ],
+    "secondaryMuscleIds": [
+      7,
+      11,
+      15
+    ],
+    "primaryMuscles": [
+      "QUADS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "CALVES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 78,
+    "id": "band_romanian_deadlift",
+    "slug": "band-romanian-deadlift",
+    "nameUz": "Rezina bilan ruminiya tortishi",
+    "nameEn": "Band Romanian Deadlift",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-romanian-deadlift/start.webp",
+    "finishImageAsset": "exercises/band-romanian-deadlift/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      11
+    ],
+    "secondaryMuscleIds": [
+      12
+    ],
+    "primaryMuscles": [
+      "HAMSTRINGS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "LOWER_BACK"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 79,
+    "id": "glute_bridge",
+    "slug": "glute-bridge",
+    "nameUz": "Dumba ko‘prigi",
+    "nameEn": "Glute Bridge",
+    "animationAsset": null,
+    "startImageAsset": "exercises/glute-bridge/start.webp",
+    "finishImageAsset": "exercises/glute-bridge/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      11
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 80,
+    "id": "band_glute_bridge",
+    "slug": "band-glute-bridge",
+    "nameUz": "Rezina tasma bilan dumba ko‘prigi",
+    "nameEn": "Band Glute Bridge",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-glute-bridge/start.webp",
+    "finishImageAsset": "exercises/band-glute-bridge/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      11
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 81,
+    "id": "single_leg_glute_bridge",
+    "slug": "single-leg-glute-bridge",
+    "nameUz": "Bir oyoqda dumba ko‘prigi",
+    "nameEn": "Single-Leg Glute Bridge",
+    "animationAsset": null,
+    "startImageAsset": "exercises/single-leg-glute-bridge/start.webp",
+    "finishImageAsset": "exercises/single-leg-glute-bridge/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      11
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 82,
+    "id": "band_lateral_walk",
+    "slug": "band-lateral-walk",
+    "nameUz": "Rezina bilan yon qadam (Lateral Walk)",
+    "nameEn": "Band Lateral Walk",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-lateral-walk/start.webp",
+    "finishImageAsset": "exercises/band-lateral-walk/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8
+    ],
+    "secondaryMuscleIds": [
+      10
+    ],
+    "primaryMuscles": [
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "QUADS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 83,
+    "id": "single_leg_rdl_bw",
+    "slug": "single-leg-rdl-bw",
+    "nameUz": "Bir oyoqda ruminiya muvozanati",
+    "nameEn": "Single-Leg Bodyweight RDL",
+    "animationAsset": null,
+    "startImageAsset": "exercises/single-leg-rdl-bw/start.webp",
+    "finishImageAsset": "exercises/single-leg-rdl-bw/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      11
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      7,
+      14,
+      15
+    ],
+    "primaryMuscles": [
+      "HAMSTRINGS",
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "ABS",
+      "CALVES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 84,
+    "id": "band_hamstring_curl",
+    "slug": "band-hamstring-curl",
+    "nameUz": "Yotib rezina bilan oyoq bukish",
+    "nameEn": "Prone Band Hamstring Curl",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-hamstring-curl/start.webp",
+    "finishImageAsset": "exercises/band-hamstring-curl/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      11
+    ],
+    "secondaryMuscleIds": [
+      7,
+      15
+    ],
+    "primaryMuscles": [
+      "HAMSTRINGS"
+    ],
+    "secondaryMuscles": [
+      "CALVES"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 85,
+    "id": "donkey_kicks",
+    "slug": "donkey-kicks",
+    "nameUz": "To‘rt oyoqlab oyoqni orqaga tepish",
+    "nameEn": "Donkey Kicks",
+    "animationAsset": null,
+    "startImageAsset": "exercises/donkey-kicks/start.webp",
+    "finishImageAsset": "exercises/donkey-kicks/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      11,
+      14
+    ],
+    "primaryMuscles": [
+      "GLUTES"
+    ],
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 86,
+    "id": "calf_raise_bw",
+    "slug": "calf-raise-bw",
+    "nameUz": "Oyoq uchiga ko‘tarilish",
+    "nameEn": "Standing Calf Raise",
+    "animationAsset": "exercises/calf-raise-bw/animation.mp4",
+    "startImageAsset": "exercises/calf-raise-bw/start.webp",
+    "finishImageAsset": "exercises/calf-raise-bw/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      7,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "CALVES"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "RepDB Free Tier",
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0",
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)",
+      "Video: Goulart via wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 87,
+    "id": "band_calf_raise",
+    "slug": "band-calf-raise",
+    "nameUz": "Rezina tasma bilan boldir ko‘tarish",
+    "nameEn": "Band Calf Raise",
+    "animationAsset": null,
+    "startImageAsset": "exercises/band-calf-raise/start.webp",
+    "finishImageAsset": "exercises/band-calf-raise/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      7,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "CALVES"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 88,
+    "id": "single_leg_calf_raise",
+    "slug": "single-leg-calf-raise",
+    "nameUz": "Bir oyoqda boldir ko‘tarish",
+    "nameEn": "Single-Leg Calf Raise",
+    "animationAsset": null,
+    "startImageAsset": "exercises/single-leg-calf-raise/start.webp",
+    "finishImageAsset": "exercises/single-leg-calf-raise/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      7,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "CALVES"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 89,
+    "id": "tibialis_raise",
+    "slug": "tibialis-raise",
+    "nameUz": "Devor tayanchida oyoq uchini ko‘tarish",
+    "nameEn": "Wall Tibialis Raise",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      7,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "CALVES"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 90,
+    "id": "burpee_no_pushup",
+    "slug": "burpee-no-pushup",
+    "nameUz": "Yengil burpee (Otjimaniyasiz)",
+    "nameEn": "Half Burpee",
+    "animationAsset": null,
+    "startImageAsset": "exercises/burpee-no-pushup/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9
+    ],
+    "primaryMuscles": [
+      "FULL_BODY",
+      "QUADS",
+      "ABS"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 91,
+    "id": "jumping_jacks",
+    "slug": "jumping-jacks",
+    "nameUz": "Yulduzcha sakrash (Jumping Jacks)",
+    "nameEn": "Jumping Jacks",
+    "animationAsset": null,
+    "startImageAsset": "exercises/jumping-jacks/start.webp",
+    "finishImageAsset": "exercises/jumping-jacks/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "FULL_BODY",
+      "SHOULDERS",
+      "CALVES"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 92,
+    "id": "bear_crawl",
+    "slug": "bear-crawl",
+    "nameUz": "Ayiq yurishi (Bear Crawl)",
+    "nameEn": "Bear Crawl",
+    "animationAsset": null,
+    "startImageAsset": "exercises/bear-crawl/start.webp",
+    "finishImageAsset": "exercises/bear-crawl/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "FULL_BODY",
+      "ABS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "QUADS"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 93,
+    "id": "brisk_walk",
+    "slug": "brisk-walk",
+    "nameUz": "Tez yurish (Kardio)",
+    "nameEn": "Brisk Walking",
+    "animationAsset": null,
+    "startImageAsset": "exercises/brisk-walk/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      12,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "FULL_BODY",
+      "CALVES",
+      "QUADS"
+    ],
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 94,
+    "id": "high_knees",
+    "slug": "high-knees",
+    "nameUz": "Tizzalarni baland ko‘tarib yugurish",
+    "nameEn": "High Knees",
+    "animationAsset": null,
+    "startImageAsset": "exercises/high-knees/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [
+      7,
+      15
+    ],
+    "primaryMuscles": [
+      "FULL_BODY",
+      "ABS",
+      "QUADS"
+    ],
+    "secondaryMuscles": [
+      "CALVES"
+    ],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 95,
+    "id": "band_thruster",
+    "slug": "band-thruster",
+    "nameUz": "Rezina bilan squat va yuqoriga press",
+    "nameEn": "Band Squat Thruster",
+    "animationAsset": null,
+    "startImageAsset": null,
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      10,
+      12
+    ],
+    "secondaryMuscleIds": [
+      5
+    ],
+    "primaryMuscles": [
+      "FULL_BODY",
+      "QUADS",
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "GLUTES",
+      "TRICEPS"
+    ],
+    "sources": [
+      "wger Anatomy SVG"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Anatomical muscles: wger.de (CC-BY-SA 4.0)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 96,
+    "id": "warmup_arm_circles",
+    "slug": "warmup-arm-circles",
+    "nameUz": "Qo‘llarni aylantirib yelka qizdirish",
+    "nameEn": "Arm Circles Warmup",
+    "animationAsset": null,
+    "startImageAsset": "exercises/warmup-arm-circles/start.webp",
+    "finishImageAsset": "exercises/warmup-arm-circles/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9
+    ],
+    "secondaryMuscleIds": [
+      4
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [
+      "CHEST"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 97,
+    "id": "warmup_scapular_pushups",
+    "slug": "warmup-scapular-pushups",
+    "nameUz": "Kuraklarni qizdirish (Scapular Push-Up)",
+    "nameEn": "Scapular Push-Up",
+    "animationAsset": null,
+    "startImageAsset": "exercises/warmup-scapular-pushups/start.webp",
+    "finishImageAsset": "exercises/warmup-scapular-pushups/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "SHOULDERS",
+      "BACK",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "wger"
+    ],
+    "licenses": [
+      "CC-BY-SA 4.0"
+    ],
+    "attributions": [
+      "Image: wger community via wger.de"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 98,
+    "id": "warmup_cat_cow",
+    "slug": "warmup-cat-cow",
+    "nameUz": "Mushuk-sigir umurtqa qizdirishi",
+    "nameEn": "Cat-Cow Mobility",
+    "animationAsset": null,
+    "startImageAsset": "exercises/warmup-cat-cow/start.webp",
+    "finishImageAsset": "exercises/warmup-cat-cow/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      3,
+      6,
+      14
+    ],
+    "primaryMuscles": [
+      "LOWER_BACK",
+      "BACK",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [
+      "ABS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 99,
+    "id": "warmup_hip_openers",
+    "slug": "warmup-hip-openers",
+    "nameUz": "Tos va ko‘krak ochuvchi qizish",
+    "nameEn": "World's Greatest Stretch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/warmup-hip-openers/start.webp",
+    "finishImageAsset": "exercises/warmup-hip-openers/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      8,
+      14
+    ],
+    "secondaryMuscleIds": [
+      2,
+      9,
+      11
+    ],
+    "primaryMuscles": [
+      "GLUTES",
+      "ABS",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "SHOULDERS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 100,
+    "id": "warmup_wrist_prep",
+    "slug": "warmup-wrist-prep",
+    "nameUz": "Bilak bo‘g‘imlarini qizdirish",
+    "nameEn": "Wrist Mobility Prep",
+    "animationAsset": null,
+    "startImageAsset": "exercises/warmup-wrist-prep/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      13
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "FOREARMS",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 101,
+    "id": "stretch_cobra",
+    "slug": "stretch-cobra",
+    "nameUz": "Press cho‘zish (Kobra holati)",
+    "nameEn": "Cobra Abdominal Stretch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/stretch-cobra/start.webp",
+    "finishImageAsset": null,
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      3,
+      6,
+      8,
+      12,
+      14
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "ABS",
+      "LOWER_BACK",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "RepDB Free Tier"
+    ],
+    "licenses": [
+      "RepDB Free Tier License v1.0"
+    ],
+    "attributions": [
+      "Exercise data by RepDB (repdb.co)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 102,
+    "id": "stretch_child_pose",
+    "slug": "stretch-child-pose",
+    "nameUz": "Bola holati (Orqa va yelka cho‘zish)",
+    "nameEn": "Child's Pose",
+    "animationAsset": null,
+    "startImageAsset": "exercises/stretch-child-pose/start.webp",
+    "finishImageAsset": "exercises/stretch-child-pose/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      8,
+      9,
+      12
+    ],
+    "secondaryMuscleIds": [
+      2
+    ],
+    "primaryMuscles": [
+      "BACK",
+      "LOWER_BACK",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 103,
+    "id": "stretch_chest_wall",
+    "slug": "stretch-chest-wall",
+    "nameUz": "Devorda ko‘krak va yelka cho‘zish",
+    "nameEn": "Wall Chest Stretch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/stretch-chest-wall/start.webp",
+    "finishImageAsset": "exercises/stretch-chest-wall/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      2,
+      4,
+      9
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "CHEST",
+      "SHOULDERS",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  },
+  {
+    "numericId": 104,
+    "id": "stretch_hamstring_hinge",
+    "slug": "stretch-hamstring-hinge",
+    "nameUz": "Son orqasi va boldir cho‘zish",
+    "nameEn": "Standing Hamstring Stretch",
+    "animationAsset": null,
+    "startImageAsset": "exercises/stretch-hamstring-hinge/start.webp",
+    "finishImageAsset": "exercises/stretch-hamstring-hinge/finish.webp",
+    "musclesFrontBase": "muscles/muscular_system_front.svg",
+    "musclesBackBase": "muscles/muscular_system_back.svg",
+    "primaryMuscleIds": [
+      7,
+      11,
+      15
+    ],
+    "secondaryMuscleIds": [],
+    "primaryMuscles": [
+      "HAMSTRINGS",
+      "CALVES",
+      "WARMUP_STRETCH"
+    ],
+    "secondaryMuscles": [],
+    "sources": [
+      "Free Exercise DB"
+    ],
+    "licenses": [
+      "Unlicense (Public Domain)"
+    ],
+    "attributions": [
+      "Photos: Free Exercise DB (Unlicense)"
+    ],
+    "verified": true
+  }
+]
